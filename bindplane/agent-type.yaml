@@ -1,0 +1,17 @@
+apiVersion: bindplane.observiq.com/v1
+kind: AgentType
+metadata:
+  name: my-custom-opentelemetry-distro
+  displayName: My Custom OpenTelemetry Distro
+  description: My custom OpenTelemetry collector distro.
+spec:
+  repositoryLink: https://github.com/<YOUR_GITHUB_USERNAME>/<YOUR_REPO_NAME>
+  platformArchSet:
+    - platform: darwin
+      arch: arm64
+    - platform: linux
+      arch: amd64
+    - platform: linux
+      arch: arm64
+    - platform: windows
+      arch: amd64
